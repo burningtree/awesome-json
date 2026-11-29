@@ -125,6 +125,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 ## Data generation
 * [jsonymize](https://github.com/cameronhunter/jsonymize) - Reads data from standard input, anonymizes, then writes to standard output.
 * [dyson](https://github.com/webpro/dyson) - Server for dynamic, fake JSON. (node.js)
+* [test-data-generator](https://github.com/caminillov10/test-data-generator) - Seeded fake records (names, emails, addresses, dates) that stay consistent within each row, also as CSV or SQL INSERTs, with an [online version](https://dataswitchpro.com/test-data-generator/). (Javascript)
 
 ## Differencing
 * [JSONPatch](https://jsonpatch.com/) - A format for describing changes to a document.
