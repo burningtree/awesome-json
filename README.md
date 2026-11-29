@@ -8,37 +8,37 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 ---
 
 * [Awesome JSON](#awesome-json)
-  * [Applications](#applications)
-  * [Binary Serialization](#binary-serialization)
-  * [Browser Extensions](#browser-extensions)
-  * [Command-line tools](#command-line-tools)
-  * [Databases](#databases)
-  * [Datasets](#datasets)
-  * [Data modeling](#data-modeling)
-  * [Data generation](#data-generation)
-  * [Differencing](#differencing)
-  * [Editors](#editors)
-  * [Format Extensions](#format-extensions)
-  * [Frontend components](#frontend-components)
-  * [Libraries](#libraries)
-  * [Linters](#linters)
-  * [Online tools](#online-tools)
-  * [Schema Specifications](#schema-specifications)
-  * [Services](#services)
-  * [Supersets](#supersets)
-  * [Related formats](#related-formats)
-  * [Resources](#resources)
-  * [Templates](#templates)
-  * [Testing](#testing)
-  * [Text Editor Plugins](#text-editor-plugins)
-  * [Transformations](#transformations)
-  * [Tutorials](#tutorials)
-  * [Queries](#queries)
-  * [JSON Schema Frontend components](#json-schema-frontend-components)
-  * [JSON Schema Tools](#json-schema-tools)
-  * [JSON Schema Resources](#json-schema-resources)
-  * [JSON Schema Validators](#json-schema-validators)
-  * [Contribute](#contribute)
+ * [Applications](#applications)
+ * [Binary Serialization](#binary-serialization)
+ * [Browser Extensions](#browser-extensions)
+ * [Command-line tools](#command-line-tools)
+ * [Databases](#databases)
+ * [Datasets](#datasets)
+ * [Data modeling](#data-modeling)
+ * [Data generation](#data-generation)
+ * [Differencing](#differencing)
+ * [Editors](#editors)
+ * [Format Extensions](#format-extensions)
+ * [Frontend components](#frontend-components)
+ * [Libraries](#libraries)
+ * [Linters](#linters)
+ * [Online tools](#online-tools)
+ * [Schema Specifications](#schema-specifications)
+ * [Services](#services)
+ * [Supersets](#supersets)
+ * [Related formats](#related-formats)
+ * [Resources](#resources)
+ * [Templates](#templates)
+ * [Testing](#testing)
+ * [Text Editor Plugins](#text-editor-plugins)
+ * [Transformations](#transformations)
+ * [Tutorials](#tutorials)
+ * [Queries](#queries)
+ * [JSON Schema Frontend components](#json-schema-frontend-components)
+ * [JSON Schema Tools](#json-schema-tools)
+ * [JSON Schema Resources](#json-schema-resources)
+ * [JSON Schema Validators](#json-schema-validators)
+ * [Contribute](#contribute)
 
 ## Applications
 * [Dadroit JSON Viewer](https://dadroit.com) - Very fast JSON Viewer, supporting huge (multi gigabytes) files, JSON log (JSON-Lines and ndjson).
@@ -77,8 +77,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [jo](https://github.com/jpmens/jo) - A small utility to create JSON objects
 * [jsoncat](https://github.com/pantuza/jsoncat) - Pretty-print Json in terminal with colors and adjusting tabs size.
 * [jq](https://github.com/jqlang/jq) - A lightweight and flexible command-line JSON processor.
-  * [jaq](https://github.com/01mf02/jaq) - A jq clone focussed on correctness, speed, and simplicity. Written in Rust.
-  * [gojq](https://github.com/itchyny/gojq) - Pure Go implementation of jq. A bit faster and more portable.
+ * [jaq](https://github.com/01mf02/jaq) - A jq clone focussed on correctness, speed, and simplicity. Written in Rust.
+ * [gojq](https://github.com/itchyny/gojq) - Pure Go implementation of jq. A bit faster and more portable.
 * [JSONKit](https://github.com/vesper-astrena/jsonkit) - Swiss Army knife: format, validate, query via dot-notation, diff, flatten, convert to CSV, and stats. Zero dependencies, Python 3.10+.
 * [livejq](https://github.com/kunalsin9h/livejq) - An alternative `jq` implementation in rust for continuous parsing without crashing on invalid JSON
 * [json](http://trentm.com/json/) - A "json" command for massaging JSON on your Unix command line.
@@ -158,7 +158,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [NDJSON](https://github.com/ndjson/ndjson-spec) (Newline delimited JSON) - a standard for delimiting JSON in stream protocols.
 * [survey.js](https://surveyjs.io/form-library) - JSON based survey library.
 * [JSON Meta Application Protocol (JMAP)](https://jmap.io/) - A protocol for synchronising JSON-based data objects efficiently, with support for push and out-of-band binary data upload/download.
-* [J<sub>ack</sub>SON: JSON secret keeper](https://github.com/rosehgal/jackson) - JSONic way of storing secrets in config file.
+* [J ack SON: JSON secret keeper](https://github.com/rosehgal/jackson) - JSONic way of storing secrets in config file.
 * [Sequence JSON](https://github.com/soundio/music-json/) - A proposal for a standard way of creating music sequence data in JSON.
 
 ## Frontend components
@@ -272,6 +272,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [DataFormatter Pro](https://dataformatterpro.com/) - Browser-based formatter, validator, diff, and converter with a tree view.
 * [JSON Blob](https://jsonblob.com/) - An online tool to view, edit, format, and share data. Also has an API for making requests against stored blobs.
 * [JSON Viewer Tool](https://jsonviewertool.com/) - Online tool to view, format, validate, minify, and convert data in the browser.
+* [JSON Formatter](https://freetools.nife.io/json-formatter/) - Format and beautify JSON in the browser.
 * [JSONLint](https://jsonlint.com/) - The JSON Validator.
 * [JSONCompare](https://jsoncompare.com/) - The Advanced Version of the JSON Linter.
 * [JSONMaster](https://jsonmaster.com/) - Free online validator, formatter, minifier and viewer.
