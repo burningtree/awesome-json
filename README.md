@@ -212,6 +212,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [essential-json](https://github.com/arkanovicz/essential-json) - A lightweight Java library for serialization, parsing and manipulation with a clean and precise API.
 * [dsl-json](https://github.com/ngs-doo/dsl-json) - A very fast streaming JSON library. Operates on byte arrays.
 * [mjson](https://github.com/bolerio/mjson) - Lean JSON Library for Java, with a compact, elegant API.
+* [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Apache-2.0 INT8 ONNX runner in Java 17+ that extracts typed entities and directional relations from text into W3C Schema.org Linked Data (`@context` / `@graph`) documents.
 
 **Javascript**
 * [JSON-js](https://github.com/douglascrockford/JSON-js) - JSON in JavaScript.
