@@ -277,6 +277,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [JSONMaster](https://jsonmaster.com/) - Free online validator, formatter, minifier and viewer.
 * [JSONMate](https://www.jsonmate.com/) - JSON editor, inspector and beautifier.
 * [JSON Editor online](https://jsoneditoronline.org/) - A web-based tool to view, edit and format.
+* [JSONL Format](https://jsonlformat.com/) - Format and validate newline-delimited records in the browser, locate malformed lines by number, and export valid records one per line.
 * [Collapsible JSON Formatter](http://www.bodurov.com/JsonFormatter/) - Formatter and Colorer of Raw Code.
 * [JSON Formatter and Validator](https://jsonformatter.curiousconcept.com/) - Formatter to help with debugging.
 * [JSON Generator](https://json-generator.com/) - Tool for generating random data.
