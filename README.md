@@ -360,6 +360,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [vim-json](https://github.com/elzr/vim-json) - A better JSON for Vim: distinct highlighting of keywords vs values, JSON-specific (non-JS) warnings, quote concealing. Pathogen-friendly.
 
 **Visual Studio Code**
+* [JSON & CSV Bench](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.json-csv-bench) - VS Code extension to preview CSV or an array of objects as a table, convert between the two formats, and format, validate and repair files locally.
 
 **Neovim**
 * [nvim-jqx](https://github.com/gennaro-tedesco/nvim-jqx) - Browse and query json files in neovim from the quickfix window. (Lua)
