@@ -133,7 +133,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [json-patch-php](https://github.com/mikemccabe/json-patch-php) - implementation of JSON-patch (IETF RFC 6902) (PHP)
 * [dffptch](https://github.com/paldepind/dffptch) - A micro library for diffing and patching using a compact diff format. (Javascript)
 * [jsondiffpatch](https://github.com/benjamine/jsondiffpatch) - Diff & patch for JavaScript objects. (Javascript)
-* [Locale Proof](https://locale-proof-game-localization.peakedart9.chatgpt.site/) - Compare game translation catalogs for missing keys and changed format placeholders.
+* [Locale Proof](https://github.com/vova12345678910/locale-proof-game-string-check) - Diff JSON game catalogs by key path and flag type changes and placeholder mismatches.
 
 ## Editors
 * [FrontAid CMS](https://frontaid.io/) - Content Management System that supports arbitrary data model structures.
