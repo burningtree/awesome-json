@@ -94,6 +94,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [jl](https://github.com/chrisdone/jl) - Functional sed for JSON.
 * [oj](https://github.com/ohler55/ojg) - A fast and flexible command line JSON processor.
 * [Parsrs](https://github.com/ShellShoccar-jpn/Parsrs) - CSV, XML, and data text parsers and generators written in pure POSIX shellscript. Includes `parsrj.sh` and `makrj.sh`.
+* [sqljsonl](https://github.com/chuanfeng-he/sqljsonl) - Query newline-delimited record files and streaming logs with SQL joins, automatic nested column inference, FTS5 full-text search, and a zero-dependency local web workbench.
 * [visidata](https://github.com/saulpw/visidata) - A terminal spreadsheet-like tool for interactively exploring data.
 * [jc](https://github.com/kellyjonbrazil/jc) - Converts the output of many CLI tools, file-types, and common strings into JSON
 * [logdy](https://github.com/logdyhq/logdy-core) - jq, tail, less, grep and awk merged together and available in a clean web UI.
