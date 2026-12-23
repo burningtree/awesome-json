@@ -269,6 +269,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 
 ## Online tools
 * [Dadroit V Web](https://dadroit.com/vweb/) - In-browser viewer for large files with tree view, RegEx search, and URL loading with auth. Fully client-side.
+* [BigViz](https://bigviz.fyi/json-viewer) - In-browser viewer that charts large arrays of records and NDJSON logs and shows other documents as a tree. Files are not uploaded.
 * [DataFormatter Pro](https://dataformatterpro.com/) - Browser-based formatter, validator, diff, and converter with a tree view.
 * [JSON Blob](https://jsonblob.com/) - An online tool to view, edit, format, and share data. Also has an API for making requests against stored blobs.
 * [JSON Viewer Tool](https://jsonviewertool.com/) - Online tool to view, format, validate, minify, and convert data in the browser.
