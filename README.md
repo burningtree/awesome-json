@@ -424,6 +424,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [Understanding JSON Schema](https://spacetelescope.github.io/understanding-json-schema/) - A website aiming to provide more accessible documentation for JSON schema.
 * [Using JSON Schema](http://usingjsonschema.com/) - a Book and GitHub project, showing how JSON Schema can be used for a variety of tasks and in different programming contexts.
 * [Awesome JSON Schema](https://github.com/sourcemeta/awesome-jsonschema) - A curated list of awesome JSON Schema resources, tutorials, tools, and more.
+* [TravelKit.dev Normalized Travel Schemas](https://travelkit.dev/schemas) - Open-source (MIT) suite of 14 Draft 2020-12 travel domain schemas (flights, hotels, rooms, rates, offers, bookings, rail, car rental, webhooks, and errors) with an interactive browser validator.
 
 ## JSON Schema Validators
 **Javascript and Node.js**
