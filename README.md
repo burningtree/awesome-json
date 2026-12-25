@@ -289,6 +289,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [jq play](https://jqplay.org/) - A playground for jq.
 * [json2yaml](https://www.json2yaml.com/) - Convert JSON to YAML online.
 * [JSON Selector Generator](http://jsonselector.com/) - A simple GUI for generating the selectors to access.
+* [JSONPathDesk](https://jsonpathdesk.com/) - Browse a document as a tree or read the value at a path, with large integers kept exact. Supports keys and array indexes, not filters or wildcards.
 * [JSON.fr](https://www.json.fr/) - Fully client-side validator and formatter.
 * [JSONtapose](https://www.jsontapose.com/) - Intuitive, beautiful and secure client-side comparison and visualization tool.
 * [jsontosdk](https://jsontosdk.vercel.app) - Paste a data sample to get typed TypeScript interfaces and a Zod schema with LLM-named types. No signup.
