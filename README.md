@@ -307,6 +307,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 * [Itemscript](https://code.google.com/archive/p/itemscript/) - Language for validating and specifying values.
 * [Kwalify](https://github.com/kvs/kwalify) - A parser, schema validator, and data binding tool
 * [Rx](https://rx.codesimply.com/) - Simple, Extensible Schemata.
+* [Open Home Quote Standard (OHQS)](https://github.com/instabids/open-home-quote-standard) - Offline-first Draft 2020-12 schema specification for 47 bilingual residential home-project scope forms and 40 municipal permit overlays.
 
 ## Services
 * [Exchange Rate API](https://www.exchangerate-api.com) - A simple and free API for currency exchange rate data.
